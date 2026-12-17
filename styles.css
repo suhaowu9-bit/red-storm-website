@@ -121,3 +121,77 @@ body.laugh-mode .laugh-poster{animation:laugh-shake .42s ease-in-out 4}
 .laugh-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .sound-toggle{border:1px solid #e8cf9b;background:#fffaf0;color:#79531b;border-radius:24px;padding:12px 16px;font-size:12px;font-weight:800;cursor:pointer}
 .sound-toggle[aria-pressed="false"]{background:#eee9df;color:#827967}
+
+/* CHAOS MEME MODE — intentionally loud, absurd and punchy */
+:root{--ink:#21130d;--deep:#28120e;--cream:#fff0c9;--mint:#ffe2a1;--line:#f0b85b}
+body{background:#fffaf0}
+.top-ribbon{background:#191313;color:#fff;font-weight:900;letter-spacing:.18em}
+.top-ribbon b{color:#ffdc24}
+.site-header{background:#fff8e9;border-bottom:3px solid #21130d}
+.brand-icon{filter:none;transform:rotate(-14deg) scale(1.15)}
+.nav a:hover{color:#f02d20}
+.nav-pill{background:#ffdf22;color:#1c120d;border:2px solid #1c120d;box-shadow:3px 3px 0 #1c120d}
+.hero{background:#ffdf27;isolation:isolate}
+.hero:before,.hero:after{border:4px dashed #20130e;opacity:.14}
+.hero-copy{transform:rotate(-1deg)}
+.eyebrow{color:#20130e;background:#fff;padding:9px 13px;border:2px solid #20130e;display:inline-flex;box-shadow:4px 4px 0 #20130e}
+.live-dot{background:#f02d20;box-shadow:0 0 0 5px #f02d2033}
+.hero h1{font-size:clamp(46px,6.1vw,82px);line-height:1.12;text-shadow:3px 3px 0 #fff,6px 6px 0 #f02d20;transform:rotate(-1.5deg)}
+.hero h1 span{color:#f02d20}
+.hero h1 span:after{display:none}
+.hero-copy>p{font-weight:800;color:#24150d;background:#fff9;padding:12px 15px;border-left:5px solid #f02d20}
+.btn-dark{background:#f02d20;color:#fff;border:2px solid #20130e;border-radius:4px;box-shadow:5px 5px 0 #20130e}
+.btn-ghost{background:#fff;border:2px solid #20130e;border-radius:4px;color:#20130e}
+.hero-footnote{font-weight:1000;color:#20130e}
+.hero-stage{filter:contrast(1.08) saturate(1.2)}
+.hero-stage .orbit{border:3px dashed #f02d20;opacity:.45}
+.hero-stage .orbit-two{border-color:#20130e}
+.hero-frog{filter:drop-shadow(12px 14px 0 #f02d20)!important;animation:frog-float 1.5s ease-in-out infinite}
+.speech-bubble{background:#f02d20;color:white;border:3px solid #20130e;border-radius:4px;box-shadow:5px 5px 0 #20130e;transform:rotate(8deg);font-size:16px;font-weight:1000}
+.speech-bubble:after{border-top-color:#20130e}
+.hero-sticker{background:#fff;border:3px solid #20130e;border-radius:2px;box-shadow:5px 5px 0 #20130e;font-weight:1000;color:#f02d20}
+.sticker-top{transform:rotate(-12deg)}.sticker-bottom{transform:rotate(11deg)}
+.stage-caption{background:#20130e;color:#fff;padding:6px 10px}
+.ticker{height:66px;background:#f02d20;color:#fff;border-top:4px solid #20130e;border-bottom:4px solid #20130e;font-size:19px;font-weight:1000;letter-spacing:.04em}
+.ticker-track{animation-duration:10s;gap:22px;text-shadow:2px 2px 0 #20130e}
+.laugh-feature{background:#20130e;color:#fff;padding-top:95px;padding-bottom:95px;position:relative;overflow:hidden}
+.laugh-feature:before{content:"🤣 HAHAHA 🤣";position:absolute;inset:auto -10px 0;font-size:clamp(60px,12vw,160px);font-weight:1000;white-space:nowrap;color:#fff;opacity:.045;pointer-events:none}
+.laugh-copy,.laugh-poster{z-index:1}
+.laugh-copy .kicker{color:#ffdf27;font-weight:1000}
+.laugh-copy h2{font-size:clamp(40px,5vw,68px);font-weight:1000;text-shadow:3px 3px 0 #f02d20}
+.laugh-copy h2 em{color:#ffdf27;text-decoration:underline;text-decoration-thickness:5px;text-underline-offset:7px}
+.laugh-copy p{color:#fff0c9;font-weight:800;font-size:15px}
+.laugh-trigger{background:#f02d20;color:#fff;border:3px solid #fff;border-radius:5px;font-size:15px;font-weight:1000;box-shadow:6px 6px 0 #ffdf27;transform:rotate(-2deg)}
+.sound-toggle{background:#ffdf27;color:#20130e;border:3px solid #fff;border-radius:5px;font-weight:1000}
+.laugh-caption{color:#ffdf27;font-weight:900}
+.laugh-poster{border:5px solid #fff;border-radius:4px;background:repeating-linear-gradient(135deg,#ffdf27 0 18px,#ffca20 18px 36px);box-shadow:12px 12px 0 #f02d20;transform:rotate(2deg)}
+.laugh-poster img{filter:contrast(1.12) saturate(1.25) drop-shadow(8px 8px 0 #f02d20)}
+.laugh-poster span{background:#20130e;color:#ffdf27;border:2px solid #fff;font-size:12px}
+.universe{background:#fff8e9}
+.section-top h2{font-weight:1000;text-shadow:2px 2px 0 #ffdf27}
+.universe-card{border:3px solid #20130e;border-radius:4px;box-shadow:6px 6px 0 #20130e;transform:rotate(-.7deg)}
+.universe-card:nth-child(2){transform:rotate(1deg)}
+.universe-card:nth-child(3){transform:rotate(-1.2deg)}
+.card-mint{background:#dfff73}.card-yellow{background:#ffdf27}.card-lilac{background:#ffb6ce}
+.text-button{background:#20130e;color:#fff;padding:10px 13px;border-radius:3px}
+.game-section{background:#f02d20}
+.game-section .kicker,.game-section .section-top h2,.game-section .section-top>p{color:#fff}
+.game-board{border:4px solid #20130e;border-radius:4px;box-shadow:10px 10px 0 #20130e}
+.game-start{background:#ffdf27;color:#20130e;border:2px solid #20130e;border-radius:3px}
+.game-playfield{background:radial-gradient(circle,#fff 0 2px,transparent 3px) 0 0/24px 24px,#ffe9b0}
+.game-bubble{border:3px solid #20130e;background:#ffdf27;box-shadow:4px 4px 0 #f02d20}
+.stickers{background:#fff8e9}
+.sticker-card{border:3px solid #20130e;border-radius:4px;box-shadow:5px 5px 0 #20130e}
+.sticker-emoji{font-size:64px;filter:contrast(1.2)}
+.guestbook{background:#20130e;border-top:8px solid #ffdf27}
+.big-smile{background:#ffdf27;color:#20130e;border:3px solid #fff;border-radius:3px;box-shadow:6px 6px 0 #f02d20;font-weight:1000}
+.footer{background:#fff8e9}
+body.laugh-mode .hero-frog{animation:unhinged-laugh .13s linear 12!important;filter:drop-shadow(13px 10px 0 #f02d20) contrast(1.25) saturate(1.4)!important}
+body.laugh-mode .laugh-poster img{animation:poster-chaos .18s ease-in-out 8;filter:contrast(1.2) saturate(1.5) drop-shadow(9px 9px 0 #f02d20)}
+body.laugh-mode .speech-bubble{animation:bubble-chaos .25s ease-in-out 8}
+body.laugh-mode .hero{background:#ffb6ce}
+@keyframes unhinged-laugh{0%{transform:rotate(-8deg) scale(1)}25%{transform:rotate(9deg) scale(1.08) translateY(-8px)}50%{transform:rotate(-11deg) scale(.96) translateY(4px)}75%{transform:rotate(10deg) scale(1.1) translateY(-5px)}100%{transform:rotate(-8deg) scale(1)}}
+@keyframes poster-chaos{0%,100%{transform:rotate(0) scale(1)}50%{transform:rotate(4deg) scale(1.1)}}
+@keyframes bubble-chaos{0%,100%{transform:rotate(8deg) scale(1)}50%{transform:rotate(-9deg) scale(1.2)}}
+.floating-bubble{font-size:32px!important;font-weight:1000;color:#f02d20;text-shadow:2px 2px 0 #ffdf27,4px 4px 0 #20130e}
+@media(max-width:650px){.hero h1{font-size:43px;text-shadow:2px 2px 0 #fff,4px 4px 0 #f02d20}.laugh-feature{padding-top:70px;padding-bottom:75px}.laugh-poster{height:340px}.laugh-copy h2{font-size:40px}.universe-card{transform:none!important}}
