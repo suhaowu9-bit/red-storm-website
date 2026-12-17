@@ -33,3 +33,22 @@
 .hero-frog:before{left:29px;transform:rotate(-12deg)}.hero-frog:after{right:29px;transform:rotate(12deg)}
 .frog-eye{border-color:#5f913d;background:#fffdf2}.frog-belly{background:#eff7d8}.frog-mouth{border-color:#315a37}.frog-cheek{background:#f38f83;opacity:.85}
 .dragon-tail{display:none}
+
+/* Reference-matched silly milk frog: golden pear body, cream tummy, green eyes */
+.hero-frog{
+  width:300px;height:410px;border-radius:48% 48% 43% 43% / 34% 34% 48% 48%;
+  background:radial-gradient(ellipse at 34% 20%,#ffe978 0%,#ffd13c 46%,#efad20 100%);
+  box-shadow:inset -18px -20px 0 #b8791b24,0 30px 45px #a8792538;
+}
+.hero-frog:before,.hero-frog:after{content:none}
+.frog-eye{top:67px;width:51px;height:54px;border:7px solid #6ca64b;background:radial-gradient(circle,#fff 58%,#e8f4d8 100%);box-shadow:0 3px 4px #81571c38}
+.eye-left{left:65px}.eye-right{right:65px}
+.frog-eye i{width:24px;height:28px;background:#101b12;border-radius:50%}
+.frog-eye i:after{width:8px;height:8px;top:4px;left:5px}
+.frog-mouth{top:145px;width:39px;height:7px;border:0;border-bottom:3px solid #49321d;border-radius:0;left:calc(50% - 65px);transform:rotate(-2deg)}
+.frog-cheek{display:none}
+.frog-belly{width:190px;height:220px;border-radius:48% 48% 45% 45%;background:linear-gradient(145deg,#fff0c4,#e9d39b);bottom:46px;left:calc(50% - 95px);opacity:1;z-index:1}
+.frog-shine{top:39px;left:72px;width:28px;height:11px;background:#fff9}
+.dragon-tail{display:none}
+.hero-stage{min-height:500px}
+.hero-stage .hero-frog{filter:none}
