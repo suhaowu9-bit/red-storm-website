@@ -117,3 +117,7 @@ body.laugh-mode .laugh-poster img{transform:scale(1.05) rotate(-2deg)}
 body.laugh-mode .laugh-poster{animation:laugh-shake .42s ease-in-out 4}
 @keyframes laugh-shake{0%,100%{transform:rotate(0) translateY(0)}20%{transform:rotate(-4deg) translateY(-5px)}45%{transform:rotate(4deg) translateY(3px)}70%{transform:rotate(-3deg) translateY(-3px)}}
 @media(max-width:650px){.hero-stage{height:430px;min-height:430px;transform:none;margin:5px 0 0}.hero-frog{height:420px;width:100%}.laugh-feature{grid-template-columns:1fr;gap:22px;padding-top:68px;padding-bottom:70px}.laugh-poster{height:330px}.laugh-copy h2{font-size:36px}}
+
+.laugh-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.sound-toggle{border:1px solid #e8cf9b;background:#fffaf0;color:#79531b;border-radius:24px;padding:12px 16px;font-size:12px;font-weight:800;cursor:pointer}
+.sound-toggle[aria-pressed="false"]{background:#eee9df;color:#827967}
