@@ -17,3 +17,19 @@
 .guestbook{background:#76531e}
 .hero h1 span{color:#d99a19}
 .hero h1 span:after{background:#ffe29a}
+
+/* Milk-frog chaos mode: bright green, goofy and bubbly */
+:root{--ink:#172b23;--green:#a8d75b;--deep:#315a37;--cream:#f7f8ed;--mint:#e7f2dc;--yellow:#f7e68b;--lilac:#ece8f7;--pink:#f6e1e2;--line:#e7eadf;--muted:#758275}
+.hero{background:linear-gradient(120deg,#f7f8ed 0%,#e9f4dc 55%,#fbf8e9 100%)}
+.ticker{background:#dff0c7;color:#315a37}
+.game-section{background:#f7faef}
+.game-playfield{background:radial-gradient(circle at 50% 40%,#fffdf7,#edf7df)}
+.btn-dark,.game-start{background:#315a37}
+.guestbook{background:#315a37}
+.hero h1 span{color:#4d813f}
+.hero h1 span:after{background:#d9efb6}
+.hero-frog{background:radial-gradient(circle at 34% 18%,#f0ffd0 0,#b8e66c 31%,#8bc34a 76%,#6da83b 100%);box-shadow:inset -13px -15px 0 #477a2926,0 30px 45px #547b3335}
+.hero-frog:before,.hero-frog:after{background:linear-gradient(145deg,#d9f3a5,#91c94c);box-shadow:inset -5px -5px 0 #477a2920;border-radius:48% 48% 22% 22%;width:58px;height:68px;top:-35px}
+.hero-frog:before{left:29px;transform:rotate(-12deg)}.hero-frog:after{right:29px;transform:rotate(12deg)}
+.frog-eye{border-color:#5f913d;background:#fffdf2}.frog-belly{background:#eff7d8}.frog-mouth{border-color:#315a37}.frog-cheek{background:#f38f83;opacity:.85}
+.dragon-tail{display:none}
