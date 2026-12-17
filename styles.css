@@ -90,3 +90,30 @@
 .game-bubble{background:radial-gradient(circle at 35% 30%,#fff 0 12%,#ffe8a6 36%,#f3c75e 100%)}
 .guestbook{background:#76501c}
 @media(max-width:650px){.hero-stage{transform:scale(.75);transform-origin:top center;margin:15px 0 -70px}}
+
+/* Laughing milk-frog: use the actual 3D character artwork, not CSS frog shapes */
+.hero-stage{min-height:560px}
+.hero-frog{all:unset;display:block;position:relative;z-index:3;width:min(100%,390px);height:520px;cursor:pointer;animation:frog-float 4s ease-in-out infinite;filter:drop-shadow(0 22px 24px #a16d1830)}
+.hero-frog img{width:100%;height:100%;object-fit:contain;display:block}
+.hero-frog:active{transform:scale(.97) rotate(-2deg)}
+.hero-stage .orbit{border-color:#edcf83}
+.hero-stage .spark{color:#e6ad37}
+.speech-bubble{font-size:15px;top:44px;right:0;background:#fff2c9;color:#7a4d16}
+.speech-bubble:after{border-top-color:#fff2c9}
+.laugh-feature{padding-top:88px;padding-bottom:90px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.laugh-copy h2{font-size:clamp(34px,4.2vw,54px);line-height:1.28;letter-spacing:-.05em;margin:16px 0}
+.laugh-copy h2 em{font-style:normal;color:#d79217}
+.laugh-copy p{color:#897a63;line-height:1.9;font-size:13px;max-width:390px}
+.laugh-trigger{border:0;border-radius:30px;background:#ffb52e;color:#54330d;padding:14px 22px;font-weight:900;margin-top:16px;box-shadow:0 8px 18px #d9922233}
+.laugh-trigger span{margin-left:10px;font-size:18px}
+.laugh-caption{font-size:11px;color:#a38b63;margin-top:14px}
+.laugh-poster{height:410px;border-radius:24px;background:linear-gradient(145deg,#fff1bf,#ffe09a);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 20px 50px #b17c2620}
+.laugh-poster img{height:100%;width:100%;object-fit:contain;position:relative;z-index:1;transition:transform .35s}
+.laugh-poster:before,.laugh-poster:after{content:"🤣";position:absolute;font-size:65px;opacity:.2;transform:rotate(-18deg)}
+.laugh-poster:before{left:20px;top:20px}.laugh-poster:after{right:20px;bottom:15px;transform:rotate(18deg)}
+.laugh-poster span{position:absolute;bottom:18px;left:20px;z-index:2;background:#fff8e6d9;border-radius:20px;padding:8px 13px;font-size:9px;font-weight:900;letter-spacing:.13em;color:#8b5b16}
+body.laugh-mode .hero-frog{animation:laugh-shake .42s ease-in-out 4}
+body.laugh-mode .laugh-poster img{transform:scale(1.05) rotate(-2deg)}
+body.laugh-mode .laugh-poster{animation:laugh-shake .42s ease-in-out 4}
+@keyframes laugh-shake{0%,100%{transform:rotate(0) translateY(0)}20%{transform:rotate(-4deg) translateY(-5px)}45%{transform:rotate(4deg) translateY(3px)}70%{transform:rotate(-3deg) translateY(-3px)}}
+@media(max-width:650px){.hero-stage{height:430px;min-height:430px;transform:none;margin:5px 0 0}.hero-frog{height:420px;width:100%}.laugh-feature{grid-template-columns:1fr;gap:22px;padding-top:68px;padding-bottom:70px}.laugh-poster{height:330px}.laugh-copy h2{font-size:36px}}
